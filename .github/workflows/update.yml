@@ -1,0 +1,46 @@
+name: Update Indian Bank Holidays
+
+on:
+  schedule:
+    - cron: "0 0 * * 0" # Every Sunday at 00:00 UTC
+  push:
+    branches: [main]
+    paths:
+      - "overrides.json"
+      - "rbi_holidays.json"
+      - "generate.py"
+  workflow_dispatch: # Manual run from the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install latest holidays & generate JSON
+        run: |
+          pip install --upgrade holidays
+          python generate.py
+
+      - name: Commit updated JSON files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          git diff --staged --quiet || (git commit -m "chore: update holiday data" && git push)
+
+      # Pushes made with GITHUB_TOKEN may not trigger a Pages build, so ask for one.
+      - name: Publish to GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" \
+            || echo "::warning::Pages build not requested. Is Pages enabled (Settings > Pages > main, /docs)?"
