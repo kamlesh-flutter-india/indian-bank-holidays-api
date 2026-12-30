@@ -50,5 +50,19 @@
   {"sender": "VM-HDFCBK-S", "text": "The UPI limit on your A/c XX1234 has been changed to Rs.50,000.00.", "expect": {"type": "ignored", "reason": "limit_change"}},
   {"sender": "VM-HDFCBK-S", "text": "Last 3 txns A/c XX1234: 01/12 Dr 250.00, 30/11 Cr 5000.00, 29/11 Dr 80.00. Avl Bal Rs.9,000.00", "expect": {"type": "ignored", "reason": "mini_statement"}},
   {"sender": "VM-HDFCBK-S", "text": "Rs.649.00 will be auto-debited from your A/c XX1234 on 05-12-26 for STREAM TV.", "expect": {"type": "ignored", "reason": "upcoming"}},
-  {"sender": "VM-HDFCBK-S", "text": "Rs.354.00 debited from A/c XX1234 as charges for not keeping minimum balance. Avl Bal: Rs.2,100.00", "expect": {"type": "transaction", "direction": "debit", "amount": "354.00", "balance": "2100.00"}}
+  {"sender": "VM-HDFCBK-S", "text": "Rs.354.00 debited from A/c XX1234 as charges for not keeping minimum balance. Avl Bal: Rs.2,100.00", "expect": {"type": "transaction", "direction": "debit", "amount": "354.00", "balance": "2100.00"}},
+  {"sender": "VM-IDBIBK-S", "text": "IDBI Bank: Rs.500.00 moved out of A/c XX1234 on 01-12-26. Bal Rs.9,000.00", "expect": {"type": "ignored", "reason": "unread"}},
+  {"sender": "VM-NEWBNK-S", "text": "Rs.500.00 moved out of A/c XX1234 on 01-12-26.", "expect": {"type": "ignored", "reason": "no_transaction"}},
+  {"sender": "VM-HDFCBK-S", "text": "Rs.500.00 debited from A/c XX1234 on 01-12-26 via UPI. In case the transaction failed, the amount will be credited back within 3 days.", "expect": {"type": "transaction", "direction": "debit", "amount": "500.00", "account": "1234"}},
+  {"sender": "VM-HDFCBK-S", "text": "Rs.300.00 sent from A/c XX1234 to RAVI STORES on 01-12-26. If unsuccessful, money will be refunded.", "expect": {"type": "transaction", "direction": "debit", "amount": "300.00", "party": "RAVI STORES"}},
+  {"sender": "VM-HDFCBK-S", "text": "Rs.400.00 debited from A/c XX1234 for a declined payment has been refunded on 02-12-26.", "expect": {"type": "transaction", "direction": "credit", "amount": "400.00"}},
+  {"sender": "VM-CANBNK-S", "text": "Your A/c XX1234 avg bal is below the required avg bal of Rs.5,000.00.", "expect": {"type": "ignored", "reason": "low_balance"}},
+  {"sender": "VM-HDFCBK-S", "text": "Your SIP of Rs.1,000.00 from A/c XX1234 is scheduled for 05-12-26.", "expect": {"type": "ignored", "reason": "upcoming"}},
+  {"sender": "VM-HDFCBK-S", "text": "You are eligible for a personal loan of Rs.2,00,000. Hurry, offer ends soon.", "expect": {"type": "ignored", "reason": "promotion"}},
+  {"sender": "VM-HDFCBK-S", "text": "Get instant loan of Rs.50,000 in your account today.", "expect": {"type": "ignored", "reason": "promotion"}},
+  {"sender": "VM-PNBSMS-S", "text": "Rs.750.00 transferred to your A/c XX3344 from MOHAN LAL on 01-12-26.", "expect": {"type": "transaction", "direction": "credit", "amount": "750.00", "account": "3344", "party": "MOHAN LAL"}},
+  {"sender": "VM-PNBSMS-S", "text": "Rs.750.00 transferred to RAVI STORES from your A/c XX3344 on 01-12-26.", "expect": {"type": "transaction", "direction": "debit", "amount": "750.00", "account": "3344", "party": "RAVI STORES"}},
+  {"sender": "VM-IDBIBK-S", "text": "IDBI Bank A/c NN56789 debited for Rs.200.00 on 01-12-26 towards SI for STREAM TV. Bal Rs.4,000.00", "expect": {"type": "transaction", "bank": "IDBI Bank", "direction": "debit", "amount": "200.00", "account": "6789", "balance": "4000.00", "channel": "AUTOPAY"}},
+  {"sender": "VM-HDFCBK-S", "text": "Your transaction of Rs.900.00 on A/c XX1234 cannot be processed.", "expect": {"type": "ignored", "reason": "failed"}},
+  {"sender": "VM-ICICIB-S", "text": "NPR 1,200.00 spent on ICICI Bank Card XX6007 on 01-Dec-26 at HILL CAFE.", "expect": {"type": "transaction", "direction": "debit", "amount": "1200.00", "currency": "NPR"}}
 ]

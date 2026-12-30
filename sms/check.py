@@ -65,6 +65,9 @@ class Rules:
             k: self.compile_all(f"party.{k}", data["party"][k], 1) for k in ("debit", "credit")
         }
         self.reject = self.compile("party.reject", data["party"]["reject"])
+        for word in data["reportWords"]:
+            if not re.fullmatch(r"[a-z]+", word):
+                raise ValueError(f"reportWords: {word!r} must be lowercase letters only")
 
     def compile_all(self, where, patterns, groups):
         return [self.compile(f"{where}[{i}]", p, groups) for i, p in enumerate(patterns)]
@@ -109,6 +112,8 @@ class Rules:
         result = {"bank": bank, "account": account, "accountKind": kind, "balance": balance, "limit": limit}
         direction = self.find_direction(rest)
         amount, currency = self.find_amount(rest)
+        if amount is not None and direction is None and bank is not None:
+            return ignored("unread")  # Money is mentioned, but no rule fits
         if direction is None or amount is None:
             if balance is not None:
                 return {"type": "balance", **result}
