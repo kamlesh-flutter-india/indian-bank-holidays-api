@@ -63,3 +63,7 @@ code, or `ALL` for every file.
   }
 }
 ```
+
+## Bank SMS rules
+
+This repository also publishes rules for reading bank SMS. See [sms/README.md](sms/README.md).

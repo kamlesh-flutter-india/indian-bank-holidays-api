@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "engine": 1,
+  "senders": {
+    "format": "^(?:[a-z]{2}-)?([a-z0-9]*[a-z][a-z0-9]*)(?:-([a-z]))?$",
+    "promotionalSuffix": "P",
+    "banks": {
+      "HDFC Bank": ["HDFCBK", "HDFCBN"],
+      "State Bank of India": ["SBIINB", "SBIUPI", "SBIPSG", "CBSSBI", "ATMSBI", "SBIBNK"],
+      "SBI Card": ["SBICRD"],
+      "ICICI Bank": ["ICICIB", "ICICIT"],
+      "Axis Bank": ["AXISBK"],
+      "Kotak Mahindra Bank": ["KOTAKB"],
+      "Punjab National Bank": ["PNBSMS"],
+      "Bank of Baroda": ["BOBTXN", "BOBSMS"],
+      "Canara Bank": ["CANBNK"],
+      "Union Bank of India": ["UNIONB", "UBOI"],
+      "Bank of India": ["BOIIND"],
+      "Central Bank of India": ["CENTBK"],
+      "Indian Bank": ["INDBNK"],
+      "Indian Overseas Bank": ["IOBCHN"],
+      "UCO Bank": ["UCOBNK"],
+      "Bank of Maharashtra": ["MAHABK"],
+      "IDBI Bank": ["IDBIBK"],
+      "IDFC FIRST Bank": ["IDFCFB"],
+      "IndusInd Bank": ["INDUSB"],
+      "Yes Bank": ["YESBNK"],
+      "Federal Bank": ["FEDBNK"],
+      "RBL Bank": ["RBLBNK"],
+      "Bandhan Bank": ["BDNSMS"],
+      "AU Small Finance Bank": ["AUBANK"],
+      "South Indian Bank": ["SIBSMS"],
+      "DBS Bank": ["DBSBNK"],
+      "HSBC": ["HSBCIN"],
+      "India Post Payments Bank": ["IPBMSG"],
+      "Airtel Payments Bank": ["AIRBNK"],
+      "Paytm Payments Bank": ["PAYTMB"],
+      "Jammu & Kashmir Bank": ["JKBANK"]
+    }
+  },
+  "fragments": {
+    "rupees": "(?<![a-z])(?:rs|inr|₹)\\.?[\\s:]*",
+    "amount": "(\\d[\\d,]*(?:\\.\\d{1,2})?)",
+    "masked": "([x*\\d][x*.\\d-]*\\d{3})(?!\\d)",
+    "account": "(?:a/c|ac|acct?|account)\\.?(?:\\s+(?:no|number|ending|with|in|is|linked|to))*[\\s.:]*",
+    "card": "(?:(?:credit|debit|atm)\\s+)?card(?:\\s+(?:no|number|ending|with|in))*[\\s.:]*",
+    "balance": "(?<!min )(?<!min\\. )(?<!minimum )(?<!average )(?<!low )\\b(?:(?:av[a-z]{0,8}|cl(?:ea)?r|curr?(?:ent)?|closing|total|net|updated|ledger)\\.?\\s*)?bal(?:ance)?\\b",
+    "limit": "\\b(?:av[a-z]{0,8}|total|credit)\\.?\\s*(?:credit\\s+|cr\\.?\\s+)?(?:limit|lmt)\\b",
+    "until": "(?=\\s+(?:of (?:rs|inr)|on|ref|refno|upi|via|using|avl|avbl|bal|if|not|dt|dated|for|from|umrn|rrn|utr|call|sms|is|has|was|by)\\b|\\s*[(;,]|\\.(?:\\s|$)|\\s+-|\\s*$)"
+  },
+  "ignore": [
+    {
+      "reason": "otp",
+      "match": "\\b(?:otp|one[- ]time (?:password|pin)|verification code)\\b[^.]{0,60}?(?:\\bis|:)\\s*\\d{4,8}\\b|\\b\\d{4,8} is (?:your |the )?[^.]{0,40}?(?:\\botp\\b|\\bone[- ]time|\\bverification code)|\\botp for (?:txn|transaction|payment|online)\\b"
+    },
+    {
+      "reason": "payment_request",
+      "match": "\\b(?:has requested|requested money|collect request|payment request)\\b"
+    },
+    {
+      "reason": "mini_statement",
+      "match": "\\bmini[- ]?(?:statement|stmt)\\b|\\blast \\d+ (?:txns?|transactions)\\b"
+    },
+    {
+      "reason": "bill_due",
+      "match": "\\b(?:total|min(?:imum)?)\\.? (?:amount |amt\\.? )?due\\b|\\b(?:payment|bill|emi)\\b.{0,60}\\b(?:is due|due (?:on|by|date))\\b",
+      "unless": "\\b(?:has been|was|is) (?:successfully )?(?:debited|credited|received)\\b"
+    },
+    {
+      "reason": "mandate",
+      "match": "\\bmandate\\b.{0,80}\\b(?:created|registered|approved|revoked|cancelled|paused|modified)\\b",
+      "unless": "\\b(?:debited|deducted)\\b"
+    },
+    {
+      "reason": "upcoming",
+      "match": "\\b(?:will|shall|to) be (?:auto[- ]?)?(?:debited|deducted|charged|credited|presented)\\b",
+      "unless": "\\b(?:has been|was|is|been) (?:successfully )?(?:debited|credited|withdrawn|deducted)\\b|(?<!be )(?<!auto )(?<!auto-)\\b(?:debited|credited|withdrawn|deducted) (?:by|for|with|from|to|in)\\b|\\b(?:sent|spent)\\b"
+    },
+    {
+      "reason": "low_balance",
+      "match": "\\b(?:minimum|min|average)\\.? (?:monthly )?(?:average )?bal(?:ance)?\\b",
+      "unless": "\\b(?:debited|deducted|charged|credited|withdrawn|spent|sent|received)\\b"
+    },
+    {
+      "reason": "payee_added",
+      "match": "\\b(?:beneficiary|payee)\\b.{0,60}\\b(?:added|registered|activated)\\b"
+    },
+    {
+      "reason": "limit_change",
+      "match": "\\blimit\\b.{0,40}\\b(?:changed|updated|modified|increased|enhanced|set to)\\b"
+    },
+    {
+      "reason": "cheque_returned",
+      "match": "\\b(?:cheque|chq)\\b.{0,80}\\b(?:returned|bounced|dishonou?red)\\b",
+      "unless": "\\bcharges?\\b"
+    },
+    {
+      "reason": "failed",
+      "match": "^(?:(?!\\bif\\b).)*\\b(?:failed|declined|unsuccessful|not successful|rejected|insufficient (?:funds|balance)|could not be (?:processed|completed|debited))\\b",
+      "unless": "(?<!will be )\\b(?:reversed|refunded|credited back)\\b"
+    },
+    {
+      "reason": "promotion",
+      "match": "\\bpre-?approved\\b|\\bapply now\\b|\\bloan offer\\b|\\b(?:cashback|discount) up ?to\\b|\\byou are eligible\\b|\\bt&c apply\\b",
+      "unless": "{{account}}{{masked}}.{0,40}\\b(?:debited|credited)\\b|\\b(?:debited|credited)\\b.{0,40}{{account}}{{masked}}"
+    }
+  ],
+  "direction": [
+    {
+      "credit": "(?<!will be )(?<!shall be )(?<!get )\\b(?:reversed|refunded|credited back)\\b"
+    },
+    {
+      "debit": "\\b(?:debited|withdrawn|withdrew|spent|sent|deducted|charged|paid)\\b",
+      "credit": "\\b(?:credited|deposited|received)\\b"
+    },
+    {
+      "debit": "\\b(?:purchase|withdrawal|transferred to|payment (?:of|to|made)|debit(?! card)|thank you for using|used (?:at|for)|(?:txn|transaction) (?:number|no|of)|dr)\\b",
+      "credit": "\\b(?:deposit|refund|credit(?! card)|added to|cr)\\b"
+    }
+  ],
+  "balance": [
+    "{{balance}}.{0,60}?{{rupees}}(-?)\\s*{{amount}}(?:\\s*(cr|dr)\\b)?",
+    "{{balance}}\\s*(?:is|:|-)?\\s*()(\\d[\\d,]*\\.\\d{2})(?:\\s*(cr|dr)\\b)?"
+  ],
+  "limit": [
+    "{{limit}}.{0,40}?{{rupees}}()\\s*{{amount}}"
+  ],
+  "amount": [
+    "{{rupees}}{{amount}}",
+    "\\b(?:debited|credited|withdrawn|spent) (?:by|for|with) {{amount}}"
+  ],
+  "foreignAmount": [
+    "\\b(usd|eur|gbp|aed|sgd|aud|cad|jpy|thb|chf|myr|sar|qar)\\.?\\s*{{amount}}"
+  ],
+  "account": [
+    { "kind": "card", "match": "\\byour (?:[a-z]+ ){0,3}?{{card}}{{masked}}" },
+    { "kind": "account", "match": "\\byour (?:[a-z]+ ){0,3}?{{account}}{{masked}}" },
+    { "kind": "account", "match": "(?<![a-z]){{account}}{{masked}}" },
+    { "kind": "card", "match": "\\b{{card}}{{masked}}" }
+  ],
+  "channel": [
+    { "name": "ATM", "match": "\\batm\\b(?! card)|\\bcash withdrawal\\b|\\bwithdrawn\\b" },
+    { "name": "AUTOPAY", "match": "\\b(?:auto-?pay|auto-?debit|e?-?nach|ecs|mandate|standing instruction|umrn)\\b" },
+    { "name": "UPI", "match": "\\b(?:upi|vpa)\\b" },
+    { "name": "IMPS", "match": "\\bimps\\b" },
+    { "name": "NEFT", "match": "\\bneft\\b" },
+    { "name": "RTGS", "match": "\\brtgs\\b" },
+    { "name": "CHEQUE", "match": "\\b(?:cheque|chq)\\b" },
+    { "name": "CARD", "match": "\\bcard\\b|\\bpos\\b" }
+  ],
+  "reference": [
+    "\\bupi/[a-z0-9]+/(\\d{9,22})\\b",
+    "\\b(?:upi|imps|neft|rtgs)?[\\s-]*(?:ref(?:erence)?|rrn|utr|txn)\\s*\\.?\\s*(?:no|number|id)?\\s*\\.?\\s*(?:is)?[\\s:/-]*([a-z]{0,6}\\d[a-z0-9]{5,21})\\b",
+    "\\b(?:upi|imps|neft|rtgs)[\\s:/-]+([a-z]{0,6}\\d[a-z0-9]{7,21})\\b"
+  ],
+  "party": {
+    "debit": [
+      ";\\s*([^;]{2,40}?) credited\\b",
+      "\\bupi/[a-z0-9]+/\\d+/([^/]{2,40}?)(?=/|\\s+not\\b|\\s*$)",
+      "\\b(?:trf to|transferred to|paid to|sent to|to vpa|towards)\\s+([a-z0-9][^;]{1,50}?){{until}}",
+      "\\bfor ([a-z][^;]{1,40}?) (?:e-?)?(?:mandate|auto-?pay)\\b",
+      "\\bon \\d\\S{4,10} (?:on|at) ([a-z0-9][^;]{1,50}?){{until}}",
+      "\\b(?:at|to)\\s+([a-z0-9][^;]{1,50}?){{until}}"
+    ],
+    "credit": [
+      "\\bupi/[a-z0-9]+/\\d+/([^/]{2,40}?)(?=/|\\s+not\\b|\\s*$)",
+      "\\b(?:from vpa|transfer from|received from|from|by)\\s+([a-z0-9][^;]{1,50}?){{until}}"
+    ],
+    "reject": "^(?:your|the|a/c|acct?|account|rs|inr|bank|card|upi|imps|neft|rtgs|cheque|chq|cash|atm|call|sms|block|report|transfer|\\d{6,}|\\d{1,2}[-/: ])|\\b(?:a/c|ac|account)\\b|\\bcard\\b.*\\d"
+  },
+  "selfTests": [
+    { "sender": "VM-HDFCBK-S", "text": "Sent Rs.250.00 From HDFC Bank A/C *1234 To RAVI STORES On 01/12/26 Ref 633512345678", "direction": "debit", "amount": "250.00" },
+    { "sender": "AD-SBIUPI-S", "text": "Dear UPI user A/C X1234 debited by 80.0 on date 01Dec26 trf to METRO CARD Refno 633512345679", "direction": "debit", "amount": "80.0" },
+    { "sender": "JD-ICICIT-S", "text": "Dear Customer, Acct XX123 is credited with Rs 5000.00 on 01-Dec-26 from ANITA SHAH. UPI:633512345680-ICICI Bank.", "direction": "credit", "amount": "5000.00" }
+  ]
+}
