@@ -3,9 +3,32 @@
 Bank holiday lists for India as static JSON, built from RBI's published dates and
 [vacanza/holidays](https://github.com/vacanza/holidays), and served by GitHub Pages.
 
+- **Everything in one file:** `https://kamlesh-flutter-india.github.io/indian-bank-holidays-api/holidays.json`
 - All India: `https://kamlesh-flutter-india.github.io/indian-bank-holidays-api/IN.json`
 - One state: `https://kamlesh-flutter-india.github.io/indian-bank-holidays-api/IN-GJ.json`
 - Build date and valid state codes: `https://kamlesh-flutter-india.github.io/indian-bank-holidays-api/meta.json`
+
+## holidays.json
+
+```json
+{
+  "date": "2027-05-17",
+  "name": "Eid al-Adha (Bakrid)",
+  "states": ["AP", "AS", "GJ"],
+  "source": "rbi",
+  "mayShift": true
+}
+```
+
+- `states`: codes from `allStates`, which also gives each state's name.
+- `source`: `rbi`, `government` (no RBI list for that state and year) or `override`.
+- `area`: `national` when the holiday applies to the whole country; absent otherwise.
+- `mayShift`: present on future holidays that depend on the moon.
+- `kind`: `bank_closing` on the yearly closing of accounts; absent otherwise.
+- `notPublished` (per year): states whose RBI list is not out yet. `noRbiOffice`: states RBI does not list.
+- A date can have more than one entry. Filter by state code, not by date alone.
+
+## Single-state files
 
 Each file maps dates to names for the current and next year: `{"2027-01-26": "Republic Day"}`
 
@@ -24,7 +47,7 @@ to the whole state. Sundays and 2nd/4th Saturdays are not included.
 
 ## Yearly update
 
-Add the new year's dates to `rbi_holidays.json` once RBI publishes them, usually in December.
+Add the new year's `offices` and `names` (and any `moon_dependent` dates) to `rbi_holidays.json` once RBI publishes them, usually in December.
 
 ## Corrections
 

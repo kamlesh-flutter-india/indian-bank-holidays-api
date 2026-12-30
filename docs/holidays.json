@@ -1,0 +1,2004 @@
+{
+  "version": 1,
+  "source": "Reserve Bank of India, https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx",
+  "readOn": "2026-12-29",
+  "allStates": [
+    {
+      "code": "AN",
+      "name": "Andaman and Nicobar Islands"
+    },
+    {
+      "code": "AP",
+      "name": "Andhra Pradesh"
+    },
+    {
+      "code": "AR",
+      "name": "Arunachal Pradesh"
+    },
+    {
+      "code": "AS",
+      "name": "Assam"
+    },
+    {
+      "code": "BR",
+      "name": "Bihar"
+    },
+    {
+      "code": "CG",
+      "name": "Chhattisgarh"
+    },
+    {
+      "code": "CH",
+      "name": "Chandigarh"
+    },
+    {
+      "code": "DH",
+      "name": "Dadra and Nagar Haveli and Daman and Diu"
+    },
+    {
+      "code": "DL",
+      "name": "Delhi"
+    },
+    {
+      "code": "GA",
+      "name": "Goa"
+    },
+    {
+      "code": "GJ",
+      "name": "Gujarat"
+    },
+    {
+      "code": "HP",
+      "name": "Himachal Pradesh"
+    },
+    {
+      "code": "HR",
+      "name": "Haryana"
+    },
+    {
+      "code": "JH",
+      "name": "Jharkhand"
+    },
+    {
+      "code": "JK",
+      "name": "Jammu and Kashmir"
+    },
+    {
+      "code": "KA",
+      "name": "Karnataka"
+    },
+    {
+      "code": "KL",
+      "name": "Kerala"
+    },
+    {
+      "code": "LA",
+      "name": "Ladakh"
+    },
+    {
+      "code": "LD",
+      "name": "Lakshadweep"
+    },
+    {
+      "code": "MH",
+      "name": "Maharashtra"
+    },
+    {
+      "code": "ML",
+      "name": "Meghalaya"
+    },
+    {
+      "code": "MN",
+      "name": "Manipur"
+    },
+    {
+      "code": "MP",
+      "name": "Madhya Pradesh"
+    },
+    {
+      "code": "MZ",
+      "name": "Mizoram"
+    },
+    {
+      "code": "NL",
+      "name": "Nagaland"
+    },
+    {
+      "code": "OD",
+      "name": "Odisha"
+    },
+    {
+      "code": "PB",
+      "name": "Punjab"
+    },
+    {
+      "code": "PY",
+      "name": "Puducherry"
+    },
+    {
+      "code": "RJ",
+      "name": "Rajasthan"
+    },
+    {
+      "code": "SK",
+      "name": "Sikkim"
+    },
+    {
+      "code": "TN",
+      "name": "Tamil Nadu"
+    },
+    {
+      "code": "TR",
+      "name": "Tripura"
+    },
+    {
+      "code": "TS",
+      "name": "Telangana"
+    },
+    {
+      "code": "UK",
+      "name": "Uttarakhand"
+    },
+    {
+      "code": "UP",
+      "name": "Uttar Pradesh"
+    },
+    {
+      "code": "WB",
+      "name": "West Bengal"
+    }
+  ],
+  "noRbiOffice": ["AN", "DH", "HR", "LA", "LD", "PB", "PY"],
+  "years": [
+    {
+      "year": 2026,
+      "notPublished": [],
+      "holidays": [
+        {
+          "date": "2026-01-01",
+          "name": "New Year's Day / Gaan-Ngai",
+          "states": ["AR", "ML", "MN", "MZ", "NL", "SK", "TN", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-01-02",
+          "name": "New Year Holiday / Mannam Jayanti",
+          "states": ["KL", "MZ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-01-03",
+          "name": "Hazrat Ali's Birthday",
+          "states": ["UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-01-12",
+          "name": "Swami Vivekananda Jayanti",
+          "states": ["WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-01-14",
+          "name": "Makar Sankranti / Magh Bihu",
+          "states": ["AR", "AS", "GJ", "OD"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-01-14",
+          "name": "Magh Bihu / Makar Sankranti / Pongal",
+          "states": ["DH"],
+          "source": "government"
+        },
+        {
+          "date": "2026-01-14",
+          "name": "Makar Sankranti",
+          "states": ["LD"],
+          "source": "government"
+        },
+        {
+          "date": "2026-01-15",
+          "name": "Uttarayana / Pongal / Maghe Sankranti / Makar Sankranti / Municipal elections (Maharashtra)",
+          "states": ["AP", "KA", "MH", "SK", "TN", "TS", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-01-15",
+          "name": "Pongal",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-01-16",
+          "name": "Thiruvalluvar Day / Kanuma",
+          "states": ["AP", "TN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-01-16",
+          "name": "Thiruvalluvar Day",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-01-17",
+          "name": "Uzhavar Thirunal",
+          "states": ["TN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-01-23",
+          "name": "Netaji Jayanti / Saraswati Puja / Vir Surendrasai Jayanti / Vasant Panchami",
+          "states": ["OD", "TR", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-01-23",
+          "name": "Sir Chottu Ram's Jayanti",
+          "states": ["HR"],
+          "source": "government"
+        },
+        {
+          "date": "2026-01-26",
+          "name": "Republic Day",
+          "states": ["AN", "AP", "AR", "AS", "BR", "CG", "CH", "DH", "DL", "GA", "GJ", "HP", "HR", "JH", "JK", "KA", "KL", "LA", "LD", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "PB", "PY", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "area": "national"
+        },
+        {
+          "date": "2026-02-18",
+          "name": "Losar",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-02-19",
+          "name": "Chhatrapati Shivaji Maharaj Jayanti",
+          "states": ["MH"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-02-20",
+          "name": "Statehood Day",
+          "states": ["AR", "MZ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-02-23",
+          "name": "Municipal elections (Jharkhand)",
+          "states": ["JH"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-02",
+          "name": "Holika Dahan",
+          "states": ["UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-03",
+          "name": "Holi / Dol Jatra / Dhulandi / Holika Dahan / Attukal Pongala",
+          "states": ["AP", "AS", "BR", "GA", "JH", "MH", "MP", "RJ", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-04",
+          "name": "Holi / Dhuleti / Yaosang / Dol Jatra",
+          "states": ["AR", "AS", "BR", "CG", "CH", "DL", "GJ", "HP", "JH", "JK", "ML", "MN", "MP", "MZ", "NL", "OD", "SK", "TR", "UK", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-04",
+          "name": "Holi",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-03-13",
+          "name": "Chapchar Kut / Jumat-ul-Wida",
+          "states": ["JK", "MZ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-17",
+          "name": "Shab-e-Qadr",
+          "states": ["JK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-19",
+          "name": "Gudi Padwa / Ugadi / Cheiraoba / Navratri begins",
+          "states": ["AP", "GA", "JK", "KA", "MH", "MN", "TN", "TS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-19",
+          "name": "Chaitra Sukladi / Cheti Chand / Gudi Padwa / Ugadi",
+          "states": ["DH"],
+          "source": "government"
+        },
+        {
+          "date": "2026-03-20",
+          "name": "Eid al-Fitr",
+          "states": ["KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-21",
+          "name": "Eid al-Fitr / Sarhul",
+          "states": ["AP", "AR", "AS", "BR", "CG", "CH", "DL", "GA", "GJ", "JH", "JK", "KA", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-21",
+          "name": "Id-ul-Fitr",
+          "states": ["AN", "DH", "HR", "LD", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-03-21",
+          "name": "Id-ul-Fitr / Nauroz",
+          "states": ["LA"],
+          "source": "government"
+        },
+        {
+          "date": "2026-03-23",
+          "name": "Shaheed-e-Azam Bhagat Singh, Sukhdev and Rajguru's Shaheedi Diwas",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-03-26",
+          "name": "Ram Navami",
+          "states": ["CH", "GJ", "HP", "MH", "MZ", "RJ", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-26",
+          "name": "Ram Navami",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-03-27",
+          "name": "Ram Navami",
+          "states": ["AP", "BR", "JH", "MP", "OD", "SK", "TS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-30",
+          "name": "Mahavir Jayanti",
+          "states": ["KA", "MP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-31",
+          "name": "Mahavir Jayanti",
+          "states": ["BR", "CG", "DL", "GJ", "JH", "MH", "RJ", "TN", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-03-31",
+          "name": "Mahavir Jayanti",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-04-01",
+          "name": "Yearly closing of bank accounts",
+          "states": ["AP", "AR", "AS", "BR", "CG", "CH", "DL", "GA", "GJ", "JK", "KA", "KL", "MH", "MN", "MP", "OD", "RJ", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "kind": "bank_closing"
+        },
+        {
+          "date": "2026-04-02",
+          "name": "Maundy Thursday",
+          "states": ["KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Good Friday",
+          "states": ["AP", "AR", "BR", "CG", "DL", "GA", "GJ", "HP", "JH", "KA", "KL", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "SK", "TN", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Good Friday",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-04-08",
+          "name": "Guru Nabha Dass's Jayanti",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-04-09",
+          "name": "Assembly election (Kerala)",
+          "states": ["KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-13",
+          "name": "Shad Suk Mynsiem",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-14",
+          "name": "Dr. Ambedkar Jayanti / Maha Vishuva Sankranti / Biju / Buisu / Tamil New Year / Bohag Bihu / Cheiraoba / Baisakhi",
+          "states": ["AP", "AR", "AS", "BR", "CH", "DL", "GA", "GJ", "HP", "JH", "JK", "KA", "KL", "MH", "MN", "MP", "MZ", "OD", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-14",
+          "name": "Dr. B. R. Ambedkar's Jayanti",
+          "states": ["AN", "DH", "LA", "LD"],
+          "source": "government"
+        },
+        {
+          "date": "2026-04-14",
+          "name": "Dr. B. R. Ambedkar's Jayanti / Puthandu",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-04-14",
+          "name": "Dr. B. R. Ambedkar's Jayanti / Vaisakhi",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-04-15",
+          "name": "Bengali New Year / Bohag Bihu / Vishu / Himachal Day",
+          "states": ["AR", "AS", "HP", "KL", "TR", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-15",
+          "name": "Vishu",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-04-16",
+          "name": "Bohag Bihu",
+          "states": ["AS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-16",
+          "name": "Vishu (Day 2)",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-04-20",
+          "name": "Basava Jayanti / Akshaya Tritiya",
+          "states": ["KA"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-21",
+          "name": "Garia Puja / Municipal election (Aizawl)",
+          "states": ["MZ", "TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-23",
+          "name": "Assembly election (Tamil Nadu)",
+          "states": ["TN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-04-29",
+          "name": "Assembly election (West Bengal)",
+          "states": ["WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Maharashtra Day / Buddha Purnima / Labour Day / Pandit Raghunath Murmu Jayanti",
+          "states": ["AP", "AR", "AS", "BR", "CG", "CH", "DL", "GA", "HP", "JH", "JK", "KA", "KL", "MH", "MN", "MP", "MZ", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Buddha Purnima",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Buddha Purnima / May Day",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-05-09",
+          "name": "Rabindranath Tagore Jayanti",
+          "states": ["WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-05-16",
+          "name": "Statehood Day",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-05-26",
+          "name": "Kazi Nazrul Islam Jayanti",
+          "states": ["TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-05-27",
+          "name": "Eid al-Adha (Bakrid)",
+          "states": ["AS", "JK", "KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-05-27",
+          "name": "Id-ul-Zuha (Bakrid)",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-05-28",
+          "name": "Eid al-Adha (Bakrid)",
+          "states": ["AP", "BR", "CG", "CH", "DL", "GA", "GJ", "HP", "JH", "JK", "KA", "KL", "MH", "ML", "MN", "MP", "MZ", "NL", "RJ", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-06-15",
+          "name": "YMA Day / Raja Sankranti",
+          "states": ["MZ", "OD"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-06-17",
+          "name": "Maharana Pratap's Jayanti",
+          "states": ["HR"],
+          "source": "government"
+        },
+        {
+          "date": "2026-06-18",
+          "name": "Guru Arjun Dev's Shaheedi Diwas",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-06-22",
+          "name": "Rev. Thomas Jones Day",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-06-26",
+          "name": "Muharram",
+          "states": ["AP", "BR", "CG", "DL", "JH", "JK", "KA", "MH", "MP", "MZ", "TN", "TR", "TS", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-06-26",
+          "name": "Muharram",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-06-29",
+          "name": "Kabir Jayanti",
+          "states": ["HP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-06-29",
+          "name": "Sant Kabir's Jayanti",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-06-30",
+          "name": "Remna Ni",
+          "states": ["MZ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-07-06",
+          "name": "MHIP Day / Dr. Syama Prasad Mookerjee Jayanti",
+          "states": ["MZ", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-07-09",
+          "name": "Beh Deinkhlam",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-07-16",
+          "name": "Rath Yatra / Kang / Harela",
+          "states": ["MN", "OD", "UK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-07-17",
+          "name": "U Tirot Sing Day",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-07-18",
+          "name": "Drukpa Tsheshi",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-07-22",
+          "name": "Kharchi Puja",
+          "states": ["TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-07-31",
+          "name": "Shaheed Udham Singh's Shaheedi Diwas",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-08-04",
+          "name": "Ker Puja",
+          "states": ["TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-08-08",
+          "name": "Tendong Lho Rum Faat",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-08-13",
+          "name": "Patriots' Day",
+          "states": ["MN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-08-15",
+          "name": "Independence Day",
+          "states": ["AN", "AP", "AR", "AS", "BR", "CG", "CH", "DH", "DL", "GA", "GJ", "HP", "HR", "JH", "JK", "KA", "KL", "LA", "LD", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "PB", "PY", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "area": "national"
+        },
+        {
+          "date": "2026-08-19",
+          "name": "Maharaja Bir Bikram Jayanti",
+          "states": ["TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-08-25",
+          "name": "First Onam / Milad-un-Nabi",
+          "states": ["KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-08-25",
+          "name": "Onam (Day 1)",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-08-26",
+          "name": "Milad-un-Nabi / Thiruvonam",
+          "states": ["AP", "BR", "CG", "DL", "JH", "JK", "KA", "KL", "MH", "MN", "MP", "TN", "TS", "UK", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-08-26",
+          "name": "Milad-un-Nabi",
+          "states": ["DH", "HR", "LA", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-08-26",
+          "name": "Milad-un-Nabi / Onam",
+          "states": ["AN", "LD"],
+          "source": "government"
+        },
+        {
+          "date": "2026-08-26",
+          "name": "Milad-un-Nabi / Onam (Day 2)",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-08-28",
+          "name": "Raksha Bandhan / Pang-Lhabsol / Friday after Milad-un-Nabi / Sree Narayana Guru Jayanti / Ayyankali Jayanti",
+          "states": ["CG", "GJ", "HP", "JK", "KL", "MP", "RJ", "SK", "UK", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-08-28",
+          "name": "Raksha Bandhan",
+          "states": ["DH", "HR"],
+          "source": "government"
+        },
+        {
+          "date": "2026-09-04",
+          "name": "Janmashtami",
+          "states": ["AP", "BR", "CG", "CH", "GJ", "HP", "JH", "JK", "KL", "ML", "MP", "MZ", "OD", "RJ", "SK", "TN", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-09-04",
+          "name": "Janmashtami (Vaishnava)",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-09-11",
+          "name": "Municipal election (Jaipur)",
+          "states": ["RJ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-09-12",
+          "name": "Srimanta Sankardeva Tithi",
+          "states": ["AS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-09-14",
+          "name": "Ganesh Chaturthi",
+          "states": ["AP", "GA", "KA", "MH", "OD", "TN", "TS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-09-14",
+          "name": "Ganesh Chaturthi",
+          "states": ["LD", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-09-14",
+          "name": "Ganesh Chaturthi / Vinayak Chaturthi",
+          "states": ["DH"],
+          "source": "government"
+        },
+        {
+          "date": "2026-09-15",
+          "name": "Samvatsari / Nuakhai / Ganesh Chaturthi (2nd day)",
+          "states": ["GA", "GJ", "OD"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-09-18",
+          "name": "Unitarian Anniversary Day",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-09-21",
+          "name": "Srimanta Sankardeva Janmotsav / Sree Narayana Guru Samadhi",
+          "states": ["AS", "KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-09-22",
+          "name": "Karma Puja",
+          "states": ["JH"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-09-23",
+          "name": "Maharaja Hari Singh Jayanti",
+          "states": ["JK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-09-23",
+          "name": "Haryana War Heroes' Shaheedi Diwas",
+          "states": ["HR"],
+          "source": "government"
+        },
+        {
+          "date": "2026-09-25",
+          "name": "Indrajatra",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-02",
+          "name": "Gandhi Jayanti",
+          "states": ["AN", "AP", "AR", "AS", "BR", "CG", "CH", "DH", "DL", "GA", "GJ", "HP", "HR", "JH", "JK", "KA", "KL", "LA", "LD", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "PB", "PY", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "area": "national"
+        },
+        {
+          "date": "2026-10-10",
+          "name": "Mahalaya Amavasya",
+          "states": ["KA", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-17",
+          "name": "Maha Saptami",
+          "states": ["TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-19",
+          "name": "Durga Ashtami / Maha Navami / Ayudha Puja / Durga Puja / Vijaya Dashami",
+          "states": ["AR", "AS", "BR", "JH", "KL", "MN", "MZ", "NL", "OD", "TN", "TR", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-19",
+          "name": "Ayudha Puja",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-10-20",
+          "name": "Dussehra / Maha Navami / Durga Puja",
+          "states": ["AP", "AR", "AS", "BR", "CG", "CH", "DL", "GA", "GJ", "HP", "JH", "JK", "KA", "KL", "MH", "ML", "MP", "MZ", "NL", "OD", "RJ", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-20",
+          "name": "Dussehra",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-10-21",
+          "name": "Vijaya Dashami / Durga Puja",
+          "states": ["AS", "KA", "KL", "ML", "SK", "TR", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-22",
+          "name": "Durga Puja",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-23",
+          "name": "Durga Puja",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-26",
+          "name": "Lakshmi Puja / Accession Day / Valmiki Jayanti",
+          "states": ["CH", "HP", "JK", "KA", "TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-26",
+          "name": "Maharshi Valmiki's Jayanti",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-10-29",
+          "name": "Karva Chauth",
+          "states": ["HP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-10-31",
+          "name": "Sardar Patel Jayanti",
+          "states": ["GJ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-02",
+          "name": "Nongkrem Dance",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-05",
+          "name": "Local elections (NTR district)",
+          "states": ["AP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-09",
+          "name": "Diwali / Lakshmi Puja / Govardhan Puja / Vishwakarma Day",
+          "states": ["AS", "CG", "CH", "MN", "MP", "RJ", "SK", "TR", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-10",
+          "name": "Diwali (Bali Pratipada) / Govardhan Puja / Lakshmi Puja / Gujarati New Year",
+          "states": ["GJ", "KA", "MH", "SK", "UK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-10",
+          "name": "Govardhan Puja",
+          "states": ["DH"],
+          "source": "government"
+        },
+        {
+          "date": "2026-11-10",
+          "name": "Vishwakarma Day",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Lakshmi Puja / Ningol Chakkouba / Bhai Dooj / Chitragupt Jayanti",
+          "states": ["HP", "MN", "SK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-13",
+          "name": "Wangala Festival",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-16",
+          "name": "Chhath Puja",
+          "states": ["BR", "JH"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-16",
+          "name": "Kartar Singh Sarabha's Shaheedi Diwas",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-11-20",
+          "name": "Igas-Bagwal",
+          "states": ["UK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-23",
+          "name": "Seng Kut Snem",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-24",
+          "name": "Guru Nanak Jayanti / Kartik Purnima",
+          "states": ["AR", "CG", "CH", "DL", "HP", "JH", "JK", "MH", "MP", "MZ", "NL", "OD", "RJ", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-11-24",
+          "name": "Guru Nanak's Jayanti",
+          "states": ["AN", "DH", "HR", "LA", "LD", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2026-11-24",
+          "name": "Guru Nanak's Jayanti / Guru Tegh Bahadur's Shaheedi Diwas",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-11-27",
+          "name": "Kanakadasa Jayanti",
+          "states": ["KA"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-01",
+          "name": "Indigenous Faith Day / State Inauguration Day",
+          "states": ["AR", "NL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-03",
+          "name": "Feast of St. Francis Xavier",
+          "states": ["GA"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-09",
+          "name": "Losoong",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-10",
+          "name": "Losoong",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-11",
+          "name": "Losoong",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-12",
+          "name": "Pa Togan Sangma Day",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-18",
+          "name": "U Soso Tham Day",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-19",
+          "name": "Goa Liberation Day",
+          "states": ["GA"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-23",
+          "name": "Christmas Holiday / Municipal election (Chandigarh)",
+          "states": ["CH", "NL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "Christmas Eve",
+          "states": ["ML", "MZ", "NL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas",
+          "states": ["AN", "AP", "AR", "AS", "BR", "CG", "CH", "DH", "DL", "GA", "GJ", "HP", "HR", "JH", "JK", "KA", "KL", "LA", "LD", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "PB", "PY", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "area": "national"
+        },
+        {
+          "date": "2026-12-26",
+          "name": "Christmas Holiday",
+          "states": ["ML", "NL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-28",
+          "name": "Jor Mela Fatehgarh Sahib",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2026-12-30",
+          "name": "U Kiang Nangbah Day",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2026-12-31",
+          "name": "New Year's Eve",
+          "states": ["MZ"],
+          "source": "rbi"
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "notPublished": ["CH", "MP"],
+      "holidays": [
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day",
+          "states": ["AR", "ML", "MN", "MZ", "NL", "SK", "TN", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-02",
+          "name": "New Year Holiday / Mannam Jayanti",
+          "states": ["KL", "MZ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-11",
+          "name": "Missionary Day",
+          "states": ["MZ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-12",
+          "name": "Swami Vivekananda Jayanti",
+          "states": ["WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-14",
+          "name": "Makar Sankranti",
+          "states": ["AR", "GJ", "OD", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-15",
+          "name": "Maghe Sankranti / Makar Sankranti / Uttarayana / Pongal / Magh Bihu",
+          "states": ["AP", "AS", "KA", "SK", "TN", "TS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-15",
+          "name": "Guru Gobind Singh's Jayanti",
+          "states": ["CH", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-01-15",
+          "name": "Magh Bihu / Makar Sankranti / Pongal",
+          "states": ["DH"],
+          "source": "government"
+        },
+        {
+          "date": "2027-01-15",
+          "name": "Makar Sankranti",
+          "states": ["LD"],
+          "source": "government"
+        },
+        {
+          "date": "2027-01-15",
+          "name": "Pongal",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-01-16",
+          "name": "Thiruvalluvar Day",
+          "states": ["TN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-16",
+          "name": "Thiruvalluvar Day",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-01-19",
+          "name": "Imoinu",
+          "states": ["MN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-20",
+          "name": "Gaan-Ngai",
+          "states": ["MN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-22",
+          "name": "Thai Poosam",
+          "states": ["TN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-23",
+          "name": "Netaji Jayanti",
+          "states": ["OD", "TR", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-01-26",
+          "name": "Republic Day",
+          "states": ["AN", "AP", "AR", "AS", "BR", "CG", "CH", "DH", "DL", "GA", "GJ", "HP", "HR", "JH", "JK", "KA", "KL", "LA", "LD", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "PB", "PY", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "area": "national"
+        },
+        {
+          "date": "2027-02-11",
+          "name": "Saraswati Puja / Vasant Panchami",
+          "states": ["OD", "TR", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-02-11",
+          "name": "Sir Chottu Ram's Jayanti",
+          "states": ["HR"],
+          "source": "government"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Lui-Ngai-Ni",
+          "states": ["MN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-02-19",
+          "name": "Chhatrapati Shivaji Maharaj Jayanti",
+          "states": ["MH"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-02-20",
+          "name": "Statehood Day / Sant Ravidas Jayanti",
+          "states": ["AR", "CG", "MZ", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-03-05",
+          "name": "Chapchar Kut / Jumat-ul-Wida",
+          "states": ["JK", "MZ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-03-06",
+          "name": "Maha Shivratri / Shab-e-Qadr",
+          "states": ["AP", "CG", "GJ", "HP", "JH", "JK", "KA", "KL", "MH", "OD", "RJ", "TS", "UK", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-03-06",
+          "name": "Maha Shivaratri",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid al-Fitr",
+          "states": ["AP", "AR", "AS", "BR", "CG", "DL", "GA", "GJ", "HP", "JH", "JK", "KA", "KL", "MH", "ML", "MN", "MZ", "NL", "OD", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "mayShift": true
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Id-ul-Fitr",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government",
+          "mayShift": true
+        },
+        {
+          "date": "2027-03-20",
+          "name": "Veerangana Avantibai's Shaheedi Diwas",
+          "states": ["MP"],
+          "source": "government"
+        },
+        {
+          "date": "2027-03-22",
+          "name": "Holi / Bihar Diwas / Holika Dahan / Dol Jatra",
+          "states": ["AP", "AS", "BR", "CG", "GA", "JH", "MH", "SK", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-03-23",
+          "name": "Holi / Dhuleti / Yaosang / Dhulandi",
+          "states": ["AR", "BR", "DL", "GJ", "HP", "JH", "JK", "ML", "MN", "MZ", "OD", "RJ", "TR", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-03-23",
+          "name": "Holi",
+          "states": ["AN", "CH", "DH", "LA", "LD", "MP", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-03-23",
+          "name": "Holi / Shaheed-e-Azam Bhagat Singh, Sukhdev and Rajguru's Shaheedi Diwas",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-03-24",
+          "name": "Holi",
+          "states": ["BR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-03-25",
+          "name": "Maundy Thursday",
+          "states": ["KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "states": ["AP", "AR", "BR", "CG", "DL", "GA", "GJ", "HP", "JH", "KA", "KL", "MH", "ML", "MN", "MZ", "NL", "OD", "SK", "TN", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-01",
+          "name": "Yearly closing of bank accounts",
+          "states": ["AP", "AR", "AS", "BR", "DL", "GA", "GJ", "JK", "KA", "KL", "MH", "MN", "MZ", "OD", "RJ", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "kind": "bank_closing"
+        },
+        {
+          "date": "2027-04-05",
+          "name": "Babu Jagjivan Ram Jayanti",
+          "states": ["TS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-04-07",
+          "name": "Gudi Padwa / Ugadi / Cheiraoba / Navratri begins",
+          "states": ["AP", "GA", "JK", "KA", "MH", "MN", "TN", "TS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-04-07",
+          "name": "Chaitra Sukladi / Cheti Chand / Gudi Padwa / Ugadi",
+          "states": ["DH"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-08",
+          "name": "Guru Nabha Dass's Jayanti",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-09",
+          "name": "Sarhul",
+          "states": ["JH"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-04-14",
+          "name": "Dr. Ambedkar Jayanti / Biju / Buisu / Cheiraoba / Tamil New Year / Bohag Bihu / Baisakhi",
+          "states": ["AP", "AS", "BR", "GA", "GJ", "JH", "JK", "KA", "KL", "MH", "MN", "OD", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-04-14",
+          "name": "Dr. B. R. Ambedkar's Jayanti",
+          "states": ["AN", "CH", "DH", "LA", "LD", "MP"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-14",
+          "name": "Dr. B. R. Ambedkar's Jayanti / Puthandu",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-14",
+          "name": "Dr. B. R. Ambedkar's Jayanti / Vaisakhi",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-15",
+          "name": "Ram Navami / Himachal Day / Bengali New Year / Bohag Bihu / Vishu",
+          "states": ["AP", "AR", "AS", "BR", "GJ", "HP", "JH", "KL", "MH", "MZ", "OD", "RJ", "SK", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-04-15",
+          "name": "Ram Navami",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-15",
+          "name": "Ram Navami / Vishu",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Bohag Bihu",
+          "states": ["AS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Vishu (Day 2)",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-19",
+          "name": "Mahavir Jayanti",
+          "states": ["BR", "CG", "DL", "GJ", "JH", "MH", "RJ", "TN", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-04-19",
+          "name": "Mahavir Jayanti",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-04-21",
+          "name": "Garia Puja",
+          "states": ["TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Maharashtra Day / Labour Day",
+          "states": ["AS", "BR", "GA", "KA", "KL", "MH", "MN", "TN", "TS", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "May Day",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-05-08",
+          "name": "Parshuram Jayanti",
+          "states": ["GJ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-05-08",
+          "name": "Akshay Tritiya / Bhagvan Shri Parshuram's Jayanti",
+          "states": ["HR"],
+          "source": "government"
+        },
+        {
+          "date": "2027-05-08",
+          "name": "Bhagvan Shri Parshuram's Jayanti",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Eid al-Adha (Bakrid)",
+          "states": ["AP", "AS", "BR", "CG", "DL", "GA", "GJ", "HP", "JH", "JK", "KA", "KL", "MH", "ML", "MN", "MZ", "NL", "RJ", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "mayShift": true
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Id-ul-Zuha (Bakrid)",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government",
+          "mayShift": true
+        },
+        {
+          "date": "2027-05-18",
+          "name": "Eid al-Adha (Bakrid)",
+          "states": ["JK"],
+          "source": "rbi",
+          "mayShift": true
+        },
+        {
+          "date": "2027-05-20",
+          "name": "Buddha Purnima / Pandit Raghunath Murmu Jayanti",
+          "states": ["AR", "BR", "CG", "DL", "HP", "JH", "JK", "MH", "MZ", "TR", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-05-20",
+          "name": "Buddha Purnima",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-05-26",
+          "name": "Kazi Nazrul Islam Jayanti",
+          "states": ["TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-06-07",
+          "name": "Maharana Pratap's Jayanti",
+          "states": ["HR"],
+          "source": "government"
+        },
+        {
+          "date": "2027-06-08",
+          "name": "Guru Arjun Dev's Shaheedi Diwas",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-06-15",
+          "name": "YMA Day / Raja Sankranti / Muharram",
+          "states": ["MZ", "OD", "TN", "TS"],
+          "source": "rbi",
+          "mayShift": true
+        },
+        {
+          "date": "2027-06-16",
+          "name": "Muharram",
+          "states": ["AP", "BR", "CG", "DL", "GJ", "JH", "JK", "KA", "MH", "RJ", "TR", "UP", "WB"],
+          "source": "rbi",
+          "mayShift": true
+        },
+        {
+          "date": "2027-06-16",
+          "name": "Muharram",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government",
+          "mayShift": true
+        },
+        {
+          "date": "2027-06-18",
+          "name": "Kabir Jayanti / Saga Dawa",
+          "states": ["HP", "SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-06-18",
+          "name": "Sant Kabir's Jayanti",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-06-30",
+          "name": "Remna Ni",
+          "states": ["MZ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-07-05",
+          "name": "Kang / Rath Yatra / Guru Hargobind Jayanti",
+          "states": ["JK", "MN", "OD"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-07-06",
+          "name": "MHIP Day / Dr. Syama Prasad Mookerjee Jayanti",
+          "states": ["MZ", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-07-12",
+          "name": "Beh Deinkhlam",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-07-13",
+          "name": "Bhanu Jayanti",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-07-17",
+          "name": "U Tirot Sing Day / Harela",
+          "states": ["ML", "UK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-07-27",
+          "name": "Ker Puja",
+          "states": ["TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-07-31",
+          "name": "Shaheed Udham Singh's Shaheedi Diwas",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-08-06",
+          "name": "Drukpa Tsheshi",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-08-13",
+          "name": "Patriots' Day",
+          "states": ["MN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-08-14",
+          "name": "Milad-un-Nabi",
+          "states": ["KL"],
+          "source": "rbi",
+          "mayShift": true
+        },
+        {
+          "date": "2027-08-15",
+          "name": "Independence Day",
+          "states": ["AN", "AP", "AR", "AS", "BR", "CG", "CH", "DH", "DL", "GA", "GJ", "HP", "HR", "JH", "JK", "KA", "KL", "LA", "LD", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "PB", "PY", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "government",
+          "area": "national"
+        },
+        {
+          "date": "2027-08-16",
+          "name": "Puducherry De Jure Transfer Day",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-08-17",
+          "name": "Raksha Bandhan / Jhulana Purnima",
+          "states": ["GJ", "OD", "RJ", "UK", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-08-17",
+          "name": "Raksha Bandhan",
+          "states": ["DH", "HR", "MP"],
+          "source": "government"
+        },
+        {
+          "date": "2027-08-19",
+          "name": "Maharaja Bir Bikram Jayanti",
+          "states": ["TR"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-08-20",
+          "name": "Friday after Milad-un-Nabi",
+          "states": ["JK"],
+          "source": "rbi",
+          "mayShift": true
+        },
+        {
+          "date": "2027-08-24",
+          "name": "Janmashtami",
+          "states": ["AP", "KL", "OD", "UK", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-08-25",
+          "name": "Janmashtami",
+          "states": ["BR", "CG", "GJ", "HP", "JH", "JK", "ML", "RJ", "SK", "TN", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-08-25",
+          "name": "Janmashtami (Vaishnava)",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-08-26",
+          "name": "Janmashtami",
+          "states": ["TS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-08-28",
+          "name": "Ayyankali Jayanti",
+          "states": ["KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-09-02",
+          "name": "Srimanta Sankardeva Tithi",
+          "states": ["AS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-09-04",
+          "name": "Ganesh Chaturthi / Samvatsari",
+          "states": ["AP", "GA", "GJ", "KA", "MH", "OD", "TN", "TS"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-09-04",
+          "name": "Ganesh Chaturthi",
+          "states": ["LD", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-09-04",
+          "name": "Ganesh Chaturthi / Vinayak Chaturthi",
+          "states": ["DH"],
+          "source": "government"
+        },
+        {
+          "date": "2027-09-11",
+          "name": "First Onam / Karma Puja",
+          "states": ["JH", "KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-09-11",
+          "name": "Onam (Day 1)",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-09-15",
+          "name": "Pang-Lhabsol / Sree Narayana Guru Jayanti",
+          "states": ["KL", "SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-09-22",
+          "name": "Sree Narayana Guru Samadhi",
+          "states": ["KL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-09-23",
+          "name": "Maharaja Hari Singh Jayanti",
+          "states": ["JK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-09-23",
+          "name": "Haryana War Heroes' Shaheedi Diwas",
+          "states": ["HR"],
+          "source": "government"
+        },
+        {
+          "date": "2027-09-29",
+          "name": "Mahalaya Amavasya",
+          "states": ["KA", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-09-30",
+          "name": "Navratri begins",
+          "states": ["RJ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-09-30",
+          "name": "Maharaj Agrasen's Jayanti",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-10-02",
+          "name": "Gandhi Jayanti",
+          "states": ["AN", "AP", "AR", "AS", "BR", "CG", "CH", "DH", "DL", "GA", "GJ", "HP", "HR", "JH", "JK", "KA", "KL", "LA", "LD", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "PB", "PY", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "area": "national"
+        },
+        {
+          "date": "2027-10-06",
+          "name": "Maha Saptami / Durga Puja",
+          "states": ["TR", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-07",
+          "name": "Durga Ashtami / Dussehra / Durga Puja",
+          "states": ["AP", "AR", "AS", "BR", "JH", "OD", "TR", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-08",
+          "name": "Durga Ashtami / Durga Puja / Maha Navami / Ayudha Puja",
+          "states": ["AR", "AS", "BR", "JH", "ML", "MN", "MZ", "NL", "OD", "TN", "TR", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-08",
+          "name": "Ayudha Puja",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-10-09",
+          "name": "Dussehra / Vijaya Dashami / Durga Puja / Maha Navami / Ayudha Puja",
+          "states": ["AP", "AS", "BR", "DL", "GA", "GJ", "JH", "JK", "KA", "KL", "MH", "ML", "NL", "RJ", "TN", "TR", "UK", "UP", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-09",
+          "name": "Dussehra",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-10-11",
+          "name": "Durga Puja",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-12",
+          "name": "Durga Puja",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-15",
+          "name": "Lakshmi Puja / Valmiki Jayanti / Kumar Purnima",
+          "states": ["HP", "KA", "OD", "TR", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-15",
+          "name": "Maharshi Valmiki's Jayanti",
+          "states": ["CH", "HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-10-18",
+          "name": "Karva Chauth / Kati Bihu",
+          "states": ["AS", "HP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-26",
+          "name": "Accession Day",
+          "states": ["JK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-28",
+          "name": "Diwali / Naraka Chaturdashi / Kali Puja",
+          "states": ["AS", "KA", "KL", "TN", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-29",
+          "name": "Diwali",
+          "states": ["AP", "AR", "BR", "CG", "DL", "GA", "GJ", "HP", "JH", "JK", "MH", "ML", "MN", "MZ", "NL", "OD", "RJ", "SK", "TR", "TS", "UK", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-29",
+          "name": "Diwali (Deepavali)",
+          "states": ["AN", "CH", "DH", "HR", "LA", "LD", "MP", "PB", "PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-10-30",
+          "name": "Diwali (Bali Pratipada) / Lakshmi Puja / Gujarati New Year / Govardhan Puja",
+          "states": ["GJ", "KA", "MH", "RJ", "SK", "UK", "UP"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-10-30",
+          "name": "Govardhan Puja",
+          "states": ["DH", "MP"],
+          "source": "government"
+        },
+        {
+          "date": "2027-10-30",
+          "name": "Vishwakarma Day",
+          "states": ["HR", "PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-11-01",
+          "name": "Kut / Kannada Rajyotsava",
+          "states": ["KA", "MN"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-11-01",
+          "name": "Haryana Day",
+          "states": ["HR"],
+          "source": "government"
+        },
+        {
+          "date": "2027-11-01",
+          "name": "Puducherry Liberation Day",
+          "states": ["PY"],
+          "source": "government"
+        },
+        {
+          "date": "2027-11-04",
+          "name": "Chhath Puja",
+          "states": ["BR", "JH", "WB"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-11-04",
+          "name": "Pratihar Shashthi or Surya Shashthi (Chhath Puja)",
+          "states": ["DH"],
+          "source": "government"
+        },
+        {
+          "date": "2027-11-05",
+          "name": "Chhath Puja",
+          "states": ["BR", "JH"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-11-10",
+          "name": "Igas-Bagwal",
+          "states": ["UK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-11-12",
+          "name": "Wangala Festival",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-11-16",
+          "name": "Kanakadasa Jayanti",
+          "states": ["KA"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-11-16",
+          "name": "Kartar Singh Sarabha's Shaheedi Diwas",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-11-23",
+          "name": "Seng Kut Snem",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-11-24",
+          "name": "Guru Tegh Bahadur's Shaheedi Diwas",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-12-01",
+          "name": "Indigenous Faith Day / State Inauguration Day",
+          "states": ["AR", "NL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-12-03",
+          "name": "Feast of St. Francis Xavier",
+          "states": ["GA"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-12-18",
+          "name": "U Soso Tham Day",
+          "states": ["ML"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-12-24",
+          "name": "Christmas Eve",
+          "states": ["ML", "MZ", "NL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Christmas",
+          "states": ["AN", "AP", "AR", "AS", "BR", "CG", "CH", "DH", "DL", "GA", "GJ", "HP", "HR", "JH", "JK", "KA", "KL", "LA", "LD", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "PB", "PY", "RJ", "SK", "TN", "TR", "TS", "UK", "UP", "WB"],
+          "source": "rbi",
+          "area": "national"
+        },
+        {
+          "date": "2027-12-27",
+          "name": "Christmas Holiday",
+          "states": ["MZ", "NL"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-12-28",
+          "name": "Christmas Holiday",
+          "states": ["MZ"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-12-28",
+          "name": "Jor Mela Fatehgarh Sahib",
+          "states": ["PB"],
+          "source": "government"
+        },
+        {
+          "date": "2027-12-29",
+          "name": "Losoong",
+          "states": ["SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-12-30",
+          "name": "U Kiang Nangbah Day / Losoong",
+          "states": ["ML", "SK"],
+          "source": "rbi"
+        },
+        {
+          "date": "2027-12-31",
+          "name": "New Year's Eve / Losoong",
+          "states": ["MZ", "SK"],
+          "source": "rbi"
+        }
+      ]
+    }
+  ]
+}
